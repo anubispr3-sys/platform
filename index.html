@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universa Academy - بوابتك للتعلم الاحترافي</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo">Universa Academy</a>
+            <nav class="main-nav">
+                <a href="courses.html">الكورسات</a>
+                <a href="#instructors">المدرسون</a>
+                <a href="about.html">لماذا نحن؟</a>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn btn-secondary">تسجيل الدخول</a>
+                <a href="register.html" class="btn btn-primary">ابدأ التعلم الآن</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#courses">الكورسات</a>
+            <a href="#instructors">المدرسون</a>
+            <a href="#features">لماذا نحن؟</a>
+            <a href="#">تسجيل الدخول</a>
+            <a href="#" class="btn btn-primary">ابدأ التعلم الآن</a>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">بوابتك للتعلم الاحترافي والوصول إلى أهدافك</h1>
+                <p class="hero-subtitle">انضم إلى آلاف الطلاب والمحترفين الذين يطورون مهاراتهم مع أفضل الخبراء في العالم العربي.</p>
+                <div class="search-bar-wrapper">
+                    <input type="search" placeholder="ماذا تريد أن تتعلم اليوم؟" class="search-input" id="main-search-input">
+                    <button class="search-button"><i class="fas fa-search"></i></button>
+
+                    <div class="search-results-popup" id="search-results-popup">
+                        <div class="results-category">
+                            <h4>الكورسات</h4>
+                            <ul>
+                                <li><a href="#"><span><i class="fas fa-video"></i></span> تحليل البيانات باستخدام Python</a></li>
+                                <li><a href="#"><span><i class="fas fa-video"></i></span> مقدمة في تطوير الواجهات الأمامية</a></li>
+                            </ul>
+                        </div>
+                        <div class="results-category">
+                            <h4>المدرسون</h4>
+                            <ul>
+                                <li><a href="#"><span><i class="fas fa-user"></i></span> د. ليلى المصري</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stat-item">
+                <i class="fas fa-video stat-icon"></i>
+                <span class="stat-number">+300</span>
+                <span class="stat-label">كورس تعليمي</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-users stat-icon"></i>
+                <span class="stat-number">+15000</span>
+                <span class="stat-label">طالب طموح</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher stat-icon"></i>
+                <span class="stat-number">+150</span>
+                <span class="stat-label">مدرس وخبير</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="featured-courses">
+        <div class="container">
+            <h2 class="section-title">أحدث الكورسات المضافة</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1542744095-291d1f67b221?q=80&w=2070&auto=format&fit=crop" alt="Marketing Course">
+                    <div class="course-content">
+                        <span class="course-category">تسويق</span>
+                        <h3 class="course-title">استراتيجيات التسويق الرقمي المتقدمة</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-user"></i> أحمد خالد</span>
+                            <span><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="course-price">$45.00</div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop" alt="Data Analysis Course">
+                    <div class="course-content">
+                        <span class="course-category">بيانات</span>
+                        <h3 class="course-title">تحليل البيانات باستخدام Python</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-user"></i> فاطمة علي</span>
+                             <span><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <div class="course-price">$55.00</div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?q=80&w=2070&auto=format&fit=crop" alt="UI/UX Course">
+                    <div class="course-content">
+                        <span class="course-category">تصميم</span>
+                        <h3 class="course-title">تصميم واجهات المستخدم (UI/UX) للمبتدئين</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-user"></i> يوسف مراد</span>
+                             <span><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="course-price free">مجاني</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">لماذا تختار Universa Academy؟</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper"><i class="fas fa-award feature-icon"></i></div>
+                    <h3 class="feature-title">محتوى عالي الجودة</h3>
+                    <p class="feature-description">كورسات تم إعدادها بواسطة خبراء لضمان أفضل تجربة تعليمية.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper"><i class="fas fa-infinity feature-icon"></i></div>
+                    <h3 class="feature-title">وصول مدى الحياة</h3>
+                    <p class="feature-description">ادفع مرة واحدة واحصل على وصول دائم لمحتوى الكورس وتحديثاته.</p>
+                </div>
+                <div class="feature-item">
+                     <div class="feature-icon-wrapper"><i class="fas fa-mobile-alt feature-icon"></i></div>
+                    <h3 class="feature-title">تعلم في أي وقت</h3>
+                    <p class="feature-description">شاهد دروسك من أي جهاز، سواء كان حاسوبك أو هاتفك المحمول.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="instructors" class="instructors-section">
+        <div class="container">
+            <h2 class="section-title">تعرف على نخبة من مدرسينا</h2>
+            <div class="instructors-grid">
+                 <div class="instructor-card">
+                    <img src="https://images.pexels.com/photos/2533038/pexels-photo-2533038.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="instructor-image">
+                    <h3 class="instructor-name">د. ليلى المصري</h3>
+                    <p class="instructor-title">خبيرة علوم البيانات والذكاء الاصطناعي</p>
+                </div>
+                 <div class="instructor-card">
+                    <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="instructor-image">
+                    <h3 class="instructor-name">م. عمر الشريف</h3>
+                    <p class="instructor-title">مطور ويب وخبير في أطر العمل الحديثة</p>
+                </div>
+                 <div class="instructor-card">
+                    <img src="https://images.pexels.com/photos/2698455/pexels-photo-2698455.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="instructor-image">
+                    <h3 class="instructor-name">أ. نادين طارق</h3>
+                    <p class="instructor-title">مستشارة تسويق رقمي معتمدة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Universa Academy</h3>
+                    <p>منصة تعليمية تهدف لتمكين الأفراد من خلال توفير محتوى عربي عالي الجودة في مختلف المجالات التقنية والإدارية.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#">جميع الكورسات</a></li>
+                        <li><a href="#">كن مدرساً معنا</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                 <div class="footer-col">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universa Academy. كل الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

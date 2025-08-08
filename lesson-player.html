@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس 1: مقدمة - Universa Academy</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="lesson-player-page">
+
+    <header class="lesson-header">
+        <div class="container">
+            <a href="course-details.html" class="back-to-course">
+                <i class="fas fa-arrow-right"></i>
+                <span>العودة للكورس</span>
+            </a>
+            <div class="lesson-title-header">
+                <h3>تحليل البيانات باستخدام Python</h3>
+                <p>| القسم 1: مقدمة إلى عالم تحليل البيانات</p>
+            </div>
+            
+            <button class="mobile-curriculum-toggle" id="mobile-curriculum-toggle">
+                <i class="fas fa-bars"></i>
+                <span>قائمة الدروس</span>
+            </button>
+
+            <div class="lesson-nav-buttons">
+                <a href="#" class="btn btn-secondary">الدرس السابق</a>
+                <a href="#" class="btn btn-primary">الدرس التالي <i class="fas fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="lesson-player-container">
+        <main class="video-main-content">
+            <div class="video-player-wrapper">
+                <div class="video-placeholder">
+                    <i class="fas fa-play"></i>
+                    <p>سيتم وضع مشغل الفيديو هنا (Bunny.net)</p>
+                </div>
+            </div>
+            
+            <div class="lesson-content-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="description">عن الدرس</button>
+                    <button class="tab-button" data-tab="resources">المرفقات</button>
+                    <button class="tab-button" data-tab="qna">الأسئلة والنقاشات</button>
+                </div>
+                <div class="tab-content-wrapper">
+                    <div class="tab-content active" id="description">
+                        <h4>ما هو تحليل البيانات؟</h4>
+                        <p>في هذا الدرس، سنقوم بتعريف المفاهيم الأساسية لتحليل البيانات، أهميته في سوق العمل، والأدوات التي سنستخدمها خلال هذا الكورس...</p>
+                    </div>
+                    <div class="tab-content" id="resources">
+                        <h4>ملفات قابلة للتحميل</h4>
+                        <ul>
+                            <li><a href="#"><i class="fas fa-file-pdf"></i> الخطة الدراسية الكاملة.pdf</a></li>
+                        </ul>
+                    </div>
+                    <div class="tab-content" id="qna">
+                        <h4>اطرح سؤالاً</h4>
+                        <textarea placeholder="اكتب سؤالك هنا..." rows="4"></textarea>
+                        <button class="btn btn-primary">إرسال السؤال</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="curriculum-sidebar" id="curriculum-sidebar">
+            <button class="close-sidebar-btn" id="close-sidebar-btn">&times;</button>
+            
+            <div class="progress-bar-container">
+                <span>تقدمك في الكورس</span>
+                <div class="progress-bar">
+                    <div class="progress-bar-fill" style="width: 15%;"></div>
+                </div>
+                <span>15% مكتمل</span>
+            </div>
+
+            <div class="curriculum-list">
+                <div class="curriculum-module active">
+                    <div class="module-header">
+                        <span><strong>القسم 1:</strong> مقدمة</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="module-content" style="max-height: 500px;">
+                        <a href="#" class="lesson-item completed"><i class="fas fa-check-circle"></i><span>ما هو تحليل البيانات؟</span></a>
+                        <a href="#" class="lesson-item active"><i class="fas fa-play-circle"></i><span>تثبيت بيئة العمل</span></a>
+                        <a href="#" class="lesson-item"><i class="far fa-circle"></i><span>تحميل موارد الكورس</span></a>
+                    </div>
+                </div>
+                <div class="curriculum-module">
+                    <div class="module-header">
+                        <span><strong>القسم 2:</strong> أساسيات Pandas</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="module-content">
+                        <a href="#" class="lesson-item"><i class="far fa-circle"></i><span>التعامل مع Series و DataFrame</span></a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
